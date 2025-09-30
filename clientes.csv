@@ -1,0 +1,36 @@
+Nombre,Apellido,Email,Teléfono,Dirección,Ciudad,Región,Código Postal
+John,Doe,johndoe@example.com,555-123-4567,123 Main St,Santiago,Metropolitana,12345
+Luis,García,luisgarcia@example.com,555-111-2222,789 Oak St,Santiago,Metropolitana,12345
+Ana,Martínez,anamartinez@example.com,555-222-3333,101 Pine St,Santiago,Metropolitana,54321
+Carlos,Rodríguez,carlosrodriguez@example.com,555-333-4444,123 Main St,Santiago,Metropolitana,67890
+Luisa,Fernández,luisafernandez@example.com,555-666-5555,555 Elm St,Santiago,Metropolitana,45678
+Pedro,López,pedrolopez@example.com,555-555-6666,555 Birch St,Santiago,Metropolitana,34567
+Joaquín,Pérez,joaquinperez@example.com,555-777-8888,246 Cedar St,Santiago,Metropolitana,23456
+Elena,Ramírez,elenaramirez@example.com,555-888-9999,999 Maple St,Santiago,Metropolitana,78901
+Fernando,Ortega,fernandoortega@example.com,555-999-0000,555 Birch St,Santiago,Metropolitana,34567
+Gabriel,Molina,gabrielmolina@example.com,555-111-2222,789 Oak St,Santiago,Metropolitana,12345
+Michael,Brown,michaelbrown@example.com,555-444-3333,555 Birch St,Santiago,Metropolitana,34567
+Luis,García,luisgarcia@example.com,555-111-2222,789 Oak St,Santiago,Metropolitana,12345
+Luisa,Fernández,luisafernandez@example.com,555-666-5555,555 Elm St,Santiago,Metropolitana,45678
+Sofía,Hernández,sofiahernandez@example.com,555-444-5555,456 Elm St,Talca,Maule,45678
+Alice,Williams,alicewilliams@example.com,555-333-2222,101 Pine St,Santiago,Metropolitana,45678
+Pedro,López,pedrolopez@example.com,555-555-6666,555 Birch St,Santiago,Metropolitana,34567
+Fernando,Ortega,fernandoortega@example.com,555-999-0000,555 Birch St,Santiago,Metropolitana,34567
+Carlos,Rodríguez,carlosrodriguez@example.com,555-333-4444,123 Main St,Santiago,Metropolitana,67890
+Gabriel,Molina,gabrielmolina@example.com,555-111-2222,789 Oak St,Santiago,Metropolitana,12345
+John,Doe,johndoe@example.com,555-123-4567,123 Main St,Santiago,Metropolitana,12345
+Isabel,Sánchez,isabelsanchez@example.com,555-222-3333,101 Pine St,Valdivia,Los Ríos,54321
+Sarah,Davis,sarahdavis@example.com,555-777-8888,999 Maple St,Viña del Mar,Valparaíso,78901
+Michael,Brown,michaelbrown@example.com,555-444-3333,555 Birch St,Santiago,Metropolitana,34567
+Laura,González,lauragonzalez@example.com,555-000-1111,333 Redwood St,Punta Arenas,Magallanes y de la Antártica Chilena,56789
+Pablo,Díaz,pablodiaz@example.com,555-777-8888,246 Cedar St,Puerto Montt,Los Lagos,23456
+Natalia,Rodríguez,nataliarodriguez@example.com,555-666-1111,101 Pine St,Concepción,Bío Bío,54321
+Andrés,Martínez,andresmartinez@example.com,555-222-4444,456 Elm St,Antofagasta,Antofagasta,67890
+José,Fernández,josefernandez@example.com,555-555-7777,789 Oak St,Temuco,La Araucanía,45678
+Diana,Pérez,dianaperez@example.com,555-333-5555,555 Cedar St,Iquique,Tarapacá,34567
+Santiago,López,santiagolopez@example.com,555-666-3333,246 Elm St,Valdivia,Los Ríos,78901
+Carla,Torres,carlatorres@example.com,555-444-1111,999 Pine St,Copiapo,Atacama,23456
+Mauricio,Ramírez,mauricioramirez@example.com,555-777-2222,101 Oak St,Rancagua,Libertador General Bernardo O'Higgins,56789
+Raquel,Ortega,raquelortega@example.com,555-888-1111,555 Cedar St,La Serena,Coquimbo,34567
+Diego,Flores,diegoflores@example.com,555-999-5555,333 Maple St,Los Ángeles
+
